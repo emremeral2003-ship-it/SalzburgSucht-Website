@@ -92,6 +92,63 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    /* Erstes Tuerchen des Adventskalenders. Gewinn wortwoertlich von Emre
+       (02.12.2026): "ein Jahr gratis Autowaschen an der Immo Carwash ...
+       und zwar jeden Tag Autowaschen."
+
+       NICHT ERFUNDEN und deshalb nicht im Text: der Teilnahmeschluss, der
+       Geldwert des Gewinns, die Teilnahmebedingungen im Detail und das
+       Verhaeltnis zwischen Mozart Car Clean und der Immo Carwash. Der Text
+       nennt beide so, wie Emre sie genannt hat, und verweist fuer die
+       Teilnahme auf die Kanaele.
+
+       Datiert auf den 1. Dezember, weil das Tuerchen an dem Tag aufging —
+       geschrieben wurde der Beitrag am 03.12. */
+    slug: "adventskalender-tuerchen-1-mozart-car-clean",
+    titel: "Erstes Türchen: ein Jahr gratis Autowaschen",
+    beschreibung:
+      "Mozart Car Clean macht den Auftakt im Salzburgsucht-Adventskalender: Zu gewinnen gibt es ein Jahr lang gratis Autowaschen an der Immo Carwash.",
+    kategorie: "Community",
+    publishedAt: "2026-12-01",
+    auszug:
+      "Hinter dem ersten Türchen steckt der Gewinn, über den im Dezember am meisten geredet wird: ein Jahr waschen, jeden Tag.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Der Adventskalender ist offen. Vom 1. bis zum 24. Dezember steht hinter jedem Türchen ein Salzburger Betrieb mit einem Gewinnspiel — und das erste gehört Mozart Car Clean.",
+        ],
+      },
+      {
+        titel: "Der Gewinn: ein Jahr gratis Autowaschen",
+        absaetze: [
+          "Zu gewinnen gibt es ein Jahr lang gratis Autowaschen an der Immo Carwash. Und zwar nicht einmal im Monat, sondern jeden Tag.",
+          "Das muss man einen Moment sacken lassen: Wer das gewinnt, kann ein Jahr lang jeden einzelnen Tag durch die Anlage fahren. Für alle, die beruflich viel unterwegs sind — Außendienst, Handwerk, Lieferdienst —, ist das kein netter Gutschein, sondern ein Posten, der sonst jeden Monat im Budget steht.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Die Teilnahme läuft über den Beitrag zum ersten Türchen auf unseren Kanälen. Dort steht auch, bis wann ihr dabei sein könnt und wie gezogen wird.",
+          "Wer gewonnen hat, geben wir auf demselben Weg bekannt — nicht per E-Mail, nicht über Dritte. Wenn euch also jemand anschreibt und nach Daten oder einer Zahlung fragt, sind wir das nicht.",
+        ],
+      },
+      {
+        titel: "Mozart Car Clean",
+        absaetze: [
+          "Mozart Car Clean gehört zu den Betrieben, mit denen wir in Salzburg zusammenarbeiten. Dass ausgerechnet dieser Betrieb den Auftakt macht, passt zum Dezember: Es ist der Monat, in dem Salz, Schneematsch und Streusplitt jedes Auto in Salzburg innerhalb einer Woche gleich aussehen lassen.",
+        ],
+      },
+      {
+        titel: "23 Türchen sind noch offen",
+        absaetze: [
+          "Hinter jedem steht ein anderer Salzburger Betrieb mit einem anderen Gewinn. Wer nichts verpassen will, schaut täglich auf unseren Kanälen vorbei — und findet die größeren Aktionen hier im Blog.",
+          "Betriebe, die selbst noch einen Tag wollen: Wie das läuft, steht in unserem Beitrag zum Adventskalender. Je später im Monat, desto weniger Tage sind übrig.",
+        ],
+      },
+    ],
+  },
+  {
     /* Adventskalender, angekuendigt von Emre am 24.11.2026.
 
        WAS HIER BEWUSST NICHT STEHT: keine Preise (gilt auf der ganzen

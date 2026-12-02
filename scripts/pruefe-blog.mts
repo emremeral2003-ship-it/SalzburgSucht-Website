@@ -296,6 +296,21 @@ ok(!/\d+\s*(€|EUR|Euro)/.test(advent), "Adventskalender nennt keinen Preis");
 ok(!/\b\d{3,}(\.\d{3})*\s*(Aufrufe|Views|Reichweite|Impressionen)/i.test(advent),
    "Adventskalender nennt keine erfundene Reichweitenzahl");
 
+/* --- Adventstuerchen ----------------------------------------------------
+   Ein Gewinnspielbeitrag darf nichts zusagen, was nicht zugesagt wurde:
+   kein Geldwert, kein Teilnahmeschluss, der nirgends steht. */
+const tuerchen1 = text("adventskalender-tuerchen-1-mozart-car-clean");
+ok(partners.some((p) => p.name === "Mozart Car Clean") && tuerchen1.includes("Mozart Car Clean"),
+   "Tuerchen 1: Betrieb ist als Partner eingetragen");
+ok(tuerchen1.includes("Immo Carwash"), "Tuerchen 1 nennt den Ort der Waesche");
+ok(!/\d+\s*(€|EUR|Euro)/.test(tuerchen1), "Tuerchen 1 nennt keinen Geldwert");
+/* Der Teilnahmeschluss steht auf den Kanaelen, nicht hier — der Beitrag
+   verweist darauf, statt ein Datum zu behaupten. */
+ok(!tuerchen1.includes("Teilnahmeschluss") && tuerchen1.includes("bis wann ihr dabei sein könnt"),
+   "Tuerchen 1 verweist fuer die Frist auf die Kanaele");
+ok(advent.includes("24") && tuerchen1.includes("23 Türchen"),
+   "Tuerchen 1 rechnet richtig weiter: 24 minus das erste");
+
 /* --- Der Datenschutz-Beitrag darf der Datenschutzerklaerung nicht widersprechen */
 const dsq = readFileSync("src/app/datenschutz/page.tsx", "utf8");
 ok(dsq.includes("Derzeit kein Analysedienst"), "Datenschutz sagt weiterhin: kein Analysedienst");
