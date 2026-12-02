@@ -92,6 +92,65 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    /* Zweites Tuerchen. Angaben wortwoertlich von Emre (03.12.2026):
+       RGS Restaurant, tuerkisches Restaurant zum Essen, zweimal 50 EUR —
+       einmal im Laden verlost, einmal unter den Kommentaren. Neue
+       Eroeffnung am 12.12.
+
+       OFFEN: In der Anfrage davor war von "Erciyes" die Rede, jetzt von
+       "RGS Restaurant". Hier steht der Name, den Emre zuletzt genannt hat.
+       Sollten das zwei verschiedene Betriebe sein, gehoert der andere in
+       einen eigenen Beitrag.
+
+       KEINE ADRESSE: liegt nicht vor. Datiert auf den 2. Dezember, weil
+       das Tuerchen an dem Tag aufging. */
+    slug: "adventskalender-tuerchen-2-rgs-restaurant",
+    titel: "Zweites Türchen: zweimal 50 € beim RGS Restaurant",
+    beschreibung:
+      "Hinter dem zweiten Türchen steht das RGS Restaurant: zweimal 50 € zu gewinnen — einmal im Laden, einmal in den Kommentaren. Neueröffnung am 12. Dezember.",
+    kategorie: "Community",
+    publishedAt: "2026-12-02",
+    auszug:
+      "Zwei Gutscheine, zwei Wege: einer wird im Lokal gezogen, einer unter den Kommentaren. Dazu eine Neueröffnung am 12. Dezember.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das zweite Türchen im Adventskalender gehört dem RGS Restaurant — einem türkischen Restaurant, in dem man sich hinsetzt und isst, statt am Tresen zu warten.",
+        ],
+      },
+      {
+        titel: "Zweimal 50 €, auf zwei Wegen",
+        absaetze: [
+          "Verlost werden zwei Gutscheine über je 50 €. Der eine wird im Laden gezogen, der andere unter den Kommentaren auf unseren Kanälen.",
+          "Das ist bewusst so aufgeteilt. Wer ohnehin vorbeikommt, hat seine Chance vor Ort — und wer das Türchen abends vom Sofa aus sieht, kann trotzdem mitmachen, ohne erst durch die halbe Stadt zu fahren. Zwei Gewinner, zwei Arten dabei zu sein.",
+        ],
+      },
+      {
+        titel: "Neueröffnung am 12. Dezember",
+        absaetze: [
+          "Zehn Tage nach dem Türchen, am 12. Dezember, ist beim RGS Restaurant Neueröffnung. Wer den Gutschein gewinnt, hat ihn also gleich für einen Anlass.",
+          "Was an dem Tag genau läuft, geben wir rechtzeitig auf unseren Kanälen bekannt.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Für den Gutschein aus den Kommentaren: unter dem Beitrag zum zweiten Türchen kommentieren. Dort steht auch, bis wann das möglich ist.",
+          "Für den zweiten: im Lokal vorbeischauen. Die Ziehung dort läuft über das Restaurant selbst.",
+          "Bekannt geben wir die Gewinner über dieselben Kanäle. Wir schreiben niemanden per E-Mail an und fragen nie nach Daten oder einer Zahlung — wenn das jemand tut, sind wir das nicht.",
+        ],
+      },
+      {
+        titel: "22 Türchen sind noch offen",
+        absaetze: [
+          "Hinter jedem steht ein anderer Salzburger Betrieb mit einem anderen Gewinn. Das erste gehörte Mozart Car Clean, mit einem Jahr gratis Autowaschen.",
+          "Betriebe, die selbst noch einen Tag wollen: Wie das läuft, steht in unserem Beitrag zum Adventskalender — die freien Tage werden jeden Tag weniger.",
+        ],
+      },
+    ],
+  },
+  {
     /* Erstes Tuerchen des Adventskalenders. Gewinn wortwoertlich von Emre
        (02.12.2026): "ein Jahr gratis Autowaschen an der Immo Carwash ...
        und zwar jeden Tag Autowaschen."

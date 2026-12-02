@@ -311,6 +311,18 @@ ok(!tuerchen1.includes("Teilnahmeschluss") && tuerchen1.includes("bis wann ihr d
 ok(advent.includes("24") && tuerchen1.includes("23 Türchen"),
    "Tuerchen 1 rechnet richtig weiter: 24 minus das erste");
 
+const tuerchen2 = text("adventskalender-tuerchen-2-rgs-restaurant");
+ok(tuerchen2.includes("RGS Restaurant"), "Tuerchen 2 nennt den Betrieb");
+ok(tuerchen2.includes("je 50 €") && tuerchen2.includes("Kommentaren") && tuerchen2.includes("im Laden"),
+   "Tuerchen 2: zwei Gutscheine auf zwei Wegen");
+ok(tuerchen2.includes("12. Dezember"), "Tuerchen 2 nennt den Tag der Neueroeffnung");
+/* Keine Adresse, solange keine vorliegt — und keine Teilnahmefrist, die
+   nirgends steht. */
+ok(!/stra\u00dfe|gasse|platz/i.test(tuerchen2), "Tuerchen 2 nennt keine erfundene Adresse");
+ok(!tuerchen2.includes("Teilnahmeschluss"), "Tuerchen 2 behauptet keine Frist");
+ok(tuerchen2.includes("22 Türchen") && tuerchen1.includes("23 Türchen"),
+   "Die Tuerchen zaehlen richtig herunter");
+
 /* --- Der Datenschutz-Beitrag darf der Datenschutzerklaerung nicht widersprechen */
 const dsq = readFileSync("src/app/datenschutz/page.tsx", "utf8");
 ok(dsq.includes("Derzeit kein Analysedienst"), "Datenschutz sagt weiterhin: kein Analysedienst");
