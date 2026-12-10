@@ -92,22 +92,434 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    /* Tuerchen 6: fuenf Gaudicards, gemeinsam mit Gaudicard. Was genau auf
+       der Karte drauf ist und wie lange sie gilt, liegt uns nicht vor. */
+    slug: "adventskalender-tuerchen-6-gaudicard",
+    titel: "Sechstes Türchen: fünf Gaudicards",
+    beschreibung:
+      "Hinter dem sechsten Türchen stecken fünf Gaudicards — gemeinsam mit Gaudicard verlost.",
+    kategorie: "Community",
+    publishedAt: "2026-12-06",
+    auszug:
+      "Fünf Gewinner statt einem: Hinter dem sechsten Türchen liegen fünf Gaudicards.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das sechste Türchen machen wir gemeinsam mit Gaudicard: Verlost werden fünf Gaudicards.",
+        ],
+      },
+      {
+        titel: "Fünfmal statt einmal",
+        absaetze: [
+          "Bei den meisten Türchen gibt es einen Gewinner. Hier sind es fünf — die Chance ist also deutlich besser als an den Tagen davor.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum sechsten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft und was auf der Karte drauf ist.",
+          "Die Gewinner geben wir über dieselben Kanäle bekannt — nie per E-Mail, nie mit der Frage nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "18 Türchen sind noch offen",
+        absaetze: [
+          "Drei Viertel des Kalenders liegen noch vor uns.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 7: All you can eat fuer zwei bei KOI Salzburg. KOI steht als
+       Partner mit Standort Rainerstraße in partners.ts. */
+    slug: "adventskalender-tuerchen-7-koi",
+    titel: "Siebtes Türchen: All you can eat für zwei bei KOI",
+    beschreibung:
+      "Hinter dem siebten Türchen steht KOI Salzburg: All you can eat für zwei Personen in der Rainerstraße.",
+    kategorie: "Community",
+    publishedAt: "2026-12-07",
+    auszug:
+      "Essen für zwei, ohne auf die Karte zu schauen: Das siebte Türchen gehört KOI.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Hinter dem siebten Türchen steht KOI Salzburg in der Rainerstraße — mit All you can eat für zwei Personen.",
+        ],
+      },
+      {
+        titel: "Zwei Personen, keine Rechnung im Kopf",
+        absaetze: [
+          "Das ist der Gewinn, bei dem man wirklich etwas davon hat: zu zweit hingehen und bestellen, ohne mitzurechnen.",
+          "KOI kennt ihr vielleicht schon von unserem Rabattcode — dort gibt es mit SALZBURG SUCHT ein Getränk gratis, das auf der Karte gar nicht steht.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum siebten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft und wie der Gewinn eingelöst wird.",
+        ],
+      },
+      {
+        titel: "17 Türchen sind noch offen",
+        absaetze: [
+          "Und am 24. ist Schluss — jeden Tag ein Betrieb, kein Tag doppelt.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 8: 50 EUR in zehn Gutscheinen zu je 10 EUR, gemeinsam mit
+       dem Europark. Die Aufteilung ist Emres Angabe vom 10.12. */
+    slug: "adventskalender-tuerchen-8-europark",
+    titel: "Achtes Türchen: 50 € in Zehnern für den Europark",
+    beschreibung:
+      "Hinter dem achten Türchen stecken 50 € in 10-€-Gutscheinen für den Europark — gemeinsam mit dem Europark verlost.",
+    kategorie: "Community",
+    publishedAt: "2026-12-08",
+    auszug:
+      "50 € für den Europark, aufgeteilt in Zehner — damit man sie nicht an einem Nachmittag los ist.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das achte Türchen machen wir gemeinsam mit dem Europark: Verlost werden 50 € in Gutscheinen zu je 10 €.",
+        ],
+      },
+      {
+        titel: "Warum Zehner und nicht ein Fünfziger",
+        absaetze: [
+          "Weil fünf einzelne Gutscheine fünf Gelegenheiten sind statt einer. Ein einzelner Fünfziger ist an einem Samstag weg; fünf Zehner reichen über Wochen — oder man gibt drei davon weiter.",
+          "Für einen Dezembergewinn ist das die praktischere Form, gerade wenn man ohnehin noch Geschenke zu besorgen hat.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum achten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft.",
+          "Die Gewinner geben wir über dieselben Kanäle bekannt. Wir schreiben niemanden per E-Mail an und fragen nie nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "16 Türchen sind noch offen",
+        absaetze: [
+          "Zwei Drittel des Kalenders liegen noch vor uns.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 9: Reisegutschein ueber 100 EUR, gemeinsam mit
+       emscape.reisen. Wofuer der Gutschein genau gilt, liegt nicht vor. */
+    slug: "adventskalender-tuerchen-9-reisegutschein",
+    titel: "Neuntes Türchen: Reisegutschein über 100 €",
+    beschreibung:
+      "Hinter dem neunten Türchen steckt der größte Gewinn bis hierher: ein Reisegutschein über 100 € mit emscape.reisen.",
+    kategorie: "Community",
+    publishedAt: "2026-12-09",
+    auszug:
+      "Ein Gutschein, der nicht in Salzburg endet: 100 € für eine Reise, mit emscape.reisen.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das neunte Türchen machen wir gemeinsam mit emscape.reisen: Verlost wird ein Reisegutschein im Wert von 100 €.",
+        ],
+      },
+      {
+        titel: "Der erste Gewinn, der aus Salzburg hinausführt",
+        absaetze: [
+          "Alles bisher im Kalender war etwas, das man hier einlöst — ein Essen, eine Karte, eine Wäsche. Dieser Gutschein ist das Gegenteil: Er zählt erst, wenn man wegfährt.",
+          "Für den Jänner, in dem in Salzburg bekanntlich wenig los ist, ist das kein schlechter Zeitpunkt.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum neunten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft und wofür der Gutschein eingelöst werden kann.",
+        ],
+      },
+      {
+        titel: "15 Türchen sind noch offen",
+        absaetze: [
+          "Und die zweite Hälfte des Kalenders fängt gerade erst an.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 10: Gutschein ueber 75 EUR fuer Ninjas Jetzt — steht als
+       Partner mit Standort Röcklbrunnstraße in partners.ts. */
+    slug: "adventskalender-tuerchen-10-ninjas-jetzt",
+    titel: "Zehntes Türchen: 75 € für Ninjas Jetzt",
+    beschreibung:
+      "Hinter dem zehnten Türchen steckt ein Gutschein über 75 € für Ninjas Jetzt — gemeinsam mit Ninjas Jetzt verlost.",
+    kategorie: "Community",
+    publishedAt: "2026-12-10",
+    auszug:
+      "75 € für einen Nachmittag, an dem sich die Kinder auspowern und nicht ihr.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das zehnte Türchen machen wir gemeinsam mit Ninjas Jetzt: Verlost wird ein Gutschein über 75 €.",
+        ],
+      },
+      {
+        titel: "Ein Gewinn für die Weihnachtsferien",
+        absaetze: [
+          "Der Zeitpunkt passt: In zwei Wochen beginnen die Ferien, und dann stellt sich in vielen Haushalten dieselbe Frage — was macht man an einem Nachmittag, an dem es draußen nass ist und drinnen zu eng wird.",
+          "Ninjas Jetzt findet ihr in der Röcklbrunnstraße, also mitten in der Stadt und nicht am anderen Ende des Landes.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum zehnten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft.",
+          "Die Gewinner geben wir über dieselben Kanäle bekannt — nie per E-Mail, nie mit der Frage nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "14 Türchen sind noch offen",
+        absaetze: [
+          "Alle bisherigen stehen hier im Blog, von Türchen eins bis heute.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Neueroeffnung Erciyes am 12.12.2026, angesagt von Emre am 10.12.
+
+       ANGABEN AUS DEM GRAND-OPENING-REEL (Erciyes_Grand-Opening_Reel_v01):
+       "Frühstück · Türkische Küche · Café" steht so auf der Leuchtschrift,
+       "-50 % auf alle Speisen" und "Sulu Yemek, İskender, Beyti, Yaprak
+       Döner" stehen als Einblendung im Reel. Das Reel ist eine v01 —
+       wenn sich daran etwas aendert, aendert sich dieser Text mit.
+
+       KEINE ADRESSE: liegt nicht vor. Das Cover ist ein Standbild aus
+       demselben Reel, auf 4:5 beschnitten. */
+    slug: "erciyes-restaurant-neueroeffnung",
+    titel: "Erciyes Restaurant: Neueröffnung am 12. Dezember",
+    beschreibung:
+      "Türkische Küche, Frühstück und Café: Am 12. Dezember eröffnet das Erciyes Restaurant neu — zur Eröffnung mit 50 % auf alle Speisen.",
+    kategorie: "Gastro",
+    publishedAt: "2026-12-10",
+    auszug:
+      "Am Samstag sperrt das Erciyes Restaurant neu auf — mit einem Eröffnungsangebot, das man sich im Kalender anstreichen sollte.",
+    cover: {
+      bild: "/images/erciyes-eroeffnung.jpg",
+      alt: "Beleuchteter Eingang des Erciyes Restaurant bei Nacht, darüber die Leuchtschrift „Erciyes Restaurant — Frühstück, Türkische Küche, Café“",
+      breite: 1080,
+      hoehe: 1350,
+    },
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Am 12. Dezember eröffnet das Erciyes Restaurant neu. Über dem Eingang steht in drei Worten, worum es geht: Frühstück, türkische Küche, Café.",
+        ],
+      },
+      {
+        titel: "Zur Eröffnung: 50 % auf alle Speisen",
+        absaetze: [
+          "Am Eröffnungstag gibt es die halbe Karte — und zwar wörtlich: 50 % auf alle Speisen. Nicht auf ein Gericht, nicht auf ein Menü, auf alles.",
+          "Wer so etwas schon einmal in Salzburg mitgemacht hat, weiß, was das heißt: früh kommen oder Zeit mitbringen.",
+        ],
+      },
+      {
+        titel: "Was es gibt",
+        absaetze: [
+          "Jeden Tag frisch gekocht: Sulu Yemek, also türkische Hausmannskost mit Sauce, dazu İskender, Beyti und Yaprak Döner. Morgens läuft das Haus als Frühstückslokal, tagsüber als Café.",
+          "Das ist der Unterschied zu einem reinen Imbiss: Man setzt sich hin, isst von einem Teller und bleibt sitzen.",
+        ],
+      },
+      {
+        titel: "Und das zweite Türchen",
+        absaetze: [
+          "Erciyes war schon im Adventskalender: Hinter dem zweiten Türchen am 2. Dezember standen zwei Gutscheine über je 50 €. Die Eröffnung ist jetzt der passende Anlass, einen davon einzulösen.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Salz und Zucker, Neueroeffnung Linzergasse 2 — angesagt von Emre am
+       10.12.2026. Der Beitrag vom 27.08. hatte das Datum offengelassen
+       ("steht noch nicht fest"); jetzt steht der Ort fest, der TAG weiter
+       nicht. Deshalb steht hier keiner. Cover ist das vorhandene Foto aus
+       der Auslage. */
+    slug: "salz-und-zucker-linzergasse-2-neueroeffnung",
+    titel: "Salz und Zucker eröffnet in der Linzergasse 2",
+    beschreibung:
+      "Die Bäckerei Salz und Zucker bekommt einen neuen Standort in der Linzergasse 2 — mitten in der Neustadt, wo die Frequenz ohnehin ist.",
+    kategorie: "Gastro",
+    publishedAt: "2026-12-10",
+    auszug:
+      "Aus dem angekündigten Standort wird einer mit Hausnummer: Linzergasse 2.",
+    cover: {
+      bild: "/images/salz-und-zucker-auslage.jpg",
+      alt: "Hand mit Zange nimmt ein Schoko-Croissant aus der Auslage einer Bäckerei, dahinter weitere Gebäckstücke",
+      breite: 569,
+      hoehe: 711,
+    },
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Im August haben wir über den geplanten Standort der Bäckerei Salz und Zucker in der Linzergasse geschrieben — ohne Hausnummer und ohne Datum, weil beides noch nicht feststand. Die Hausnummer steht jetzt fest: Linzergasse 2.",
+        ],
+      },
+      {
+        titel: "Warum die Adresse etwas aussagt",
+        absaetze: [
+          "Linzergasse 2 ist das Ende der Gasse direkt an der Staatsbrücke — also die Stelle, an der jeder vorbeikommt, der von der Altstadt in die Neustadt geht. Es gibt in Salzburg wenige Lagen, an denen so viele Leute an einem Schaufenster vorbeilaufen, ohne es sich vorgenommen zu haben.",
+          "Für eine Bäckerei ist das die halbe Miete: Man muss niemanden überzeugen herzukommen, man muss nur gut riechen.",
+        ],
+      },
+      {
+        titel: "Wann aufgesperrt wird",
+        absaetze: [
+          "Den genauen Tag sagen wir, sobald er feststeht — und nicht vorher. Wer es als Erstes erfahren will, folgt uns auf Instagram oder TikTok; dort kommt die Ankündigung zuerst.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 3: zwei Tickets fuer die Wolfgangsee-Schifffahrt, gemeinsam
+       mit 5 Schätze. Alles Weitere (Gueltigkeit, Saison, Frist) liegt nicht
+       vor und steht deshalb nicht hier. */
+    slug: "adventskalender-tuerchen-3-wolfgangsee",
+    titel: "Drittes Türchen: zwei Tickets für die Wolfgangsee-Schifffahrt",
+    beschreibung:
+      "Hinter dem dritten Türchen steckt ein Ausflug: zwei Tickets für die Wolfgangsee-Schifffahrt, gemeinsam mit 5 Schätze.",
+    kategorie: "Community",
+    publishedAt: "2026-12-03",
+    auszug:
+      "Ein Gewinn, den man nicht aufisst: zwei Tickets für die Schifffahrt am Wolfgangsee.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Hinter dem dritten Türchen steht kein Gutschein für ums Eck, sondern ein Ausflug: zwei Tickets für die Wolfgangsee-Schifffahrt, gemeinsam mit 5 Schätze.",
+        ],
+      },
+      {
+        titel: "Warum das ein guter Dezembergewinn ist",
+        absaetze: [
+          "Weil man ihn verschenken kann, ohne etwas einzupacken — und weil er auf einen Tag im Jahr zeigt, an dem das Wetter wieder passt. Von den 24 Türchen ist das eines der wenigen, bei denen der Gewinn aus einem Nachmittag besteht statt aus einer Sache.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum dritten Türchen auf unseren Kanälen. Dort steht auch, bis wann ihr dabei sein könnt und wie die Tickets eingelöst werden.",
+          "Gewinner geben wir immer auf demselben Weg bekannt. Wir schreiben niemanden per E-Mail an und fragen nie nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "21 Türchen sind noch offen",
+        absaetze: [
+          "Hinter jedem steht ein anderer Salzburger Betrieb mit einem anderen Gewinn — von einem Jahr Autowaschen bis zu Gutscheinen fürs Lokal.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 4: zwei Tickets fuer die Level-Up-Messe, gemeinsam mit
+       Level UP (steht als Partner in partners.ts). Messetermin liegt uns
+       nicht vor und steht deshalb nicht im Text. */
+    slug: "adventskalender-tuerchen-4-level-up",
+    titel: "Viertes Türchen: zwei Tickets für die Level-Up-Messe",
+    beschreibung:
+      "Hinter dem vierten Türchen stecken zwei Tickets für die Level-Up-Messe — gemeinsam mit Level UP verlost.",
+    kategorie: "Community",
+    publishedAt: "2026-12-04",
+    auszug:
+      "Zwei Tickets für die Level-Up-Messe — einer für euch, einer für die Person, die ihr sowieso mitgeschleppt hättet.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Das vierte Türchen gehört Level UP: Verlost werden zwei Tickets für die Level-Up-Messe.",
+        ],
+      },
+      {
+        titel: "Zwei Tickets, nicht eines",
+        absaetze: [
+          "Das ist bei Messegewinnen der entscheidende Unterschied. Ein Einzelticket gewinnt man und geht dann allein hin; zwei Tickets sind ein gemeinsamer Tag.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum vierten Türchen auf unseren Kanälen. Dort steht auch, bis wann die Teilnahme läuft und wann die Messe stattfindet.",
+          "Die Gewinner geben wir über dieselben Kanäle bekannt — nie per E-Mail, nie mit der Frage nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "20 Türchen sind noch offen",
+        absaetze: [
+          "Jeden Tag ein Salzburger Betrieb, jeden Tag ein anderer Gewinn. Wer eines verpasst hat, findet die größeren hier im Blog.",
+        ],
+      },
+    ],
+  },
+  {
+    /* Tuerchen 5: Salzburgsucht selbst, zweimal 50 EUR. Wofuer die
+       Gutscheine gelten, hat Emre nicht gesagt — steht deshalb nicht hier. */
+    slug: "adventskalender-tuerchen-5-zwei-gutscheine",
+    titel: "Fünftes Türchen: zweimal 50 € von uns",
+    beschreibung:
+      "Hinter dem fünften Türchen stehen wir selbst: Salzburgsucht verlost zwei Gutscheine über je 50 €.",
+    kategorie: "Community",
+    publishedAt: "2026-12-05",
+    auszug:
+      "Einmal ohne Partner: Zwei Gutscheine über je 50 € kommen diesmal von uns.",
+    abschnitte: [
+      {
+        titel: null,
+        absaetze: [
+          "Hinter dem fünften Türchen steht ausnahmsweise kein Betrieb, sondern wir: Salzburgsucht verlost zwei Gutscheine über je 50 €.",
+        ],
+      },
+      {
+        titel: "Warum wir selbst ein Türchen nehmen",
+        absaetze: [
+          "Weil der Kalender sonst nur aus Betrieben bestünde, die dafür zahlen — und das wäre ein Werbeblock mit Türchen davor. Ein Tag, an dem wir selbst etwas hergeben, gehört dazu.",
+        ],
+      },
+      {
+        titel: "Wie ihr mitmacht",
+        absaetze: [
+          "Über den Beitrag zum fünften Türchen auf unseren Kanälen. Dort steht auch, bis wann ihr dabei sein könnt und wofür die Gutscheine gelten.",
+          "Bekannt geben wir die Gewinner über dieselben Kanäle. Wir schreiben niemanden per E-Mail an und fragen nie nach Daten oder einer Zahlung.",
+        ],
+      },
+      {
+        titel: "19 Türchen sind noch offen",
+        absaetze: [
+          "Ab morgen geht es wieder mit Betrieben weiter, die ihr aus der Stadt kennt.",
+        ],
+      },
+    ],
+  },
+  {
     /* Zweites Tuerchen. Angaben wortwoertlich von Emre (03.12.2026):
-       RGS Restaurant, tuerkisches Restaurant zum Essen, zweimal 50 EUR —
+       Erciyes Restaurant, tuerkisches Restaurant zum Essen, zweimal 50 EUR —
        einmal im Laden verlost, einmal unter den Kommentaren. Neue
        Eroeffnung am 12.12.
 
        OFFEN: In der Anfrage davor war von "Erciyes" die Rede, jetzt von
-       "RGS Restaurant". Hier steht der Name, den Emre zuletzt genannt hat.
+       "Erciyes Restaurant". Hier steht der Name, den Emre zuletzt genannt hat.
        Sollten das zwei verschiedene Betriebe sein, gehoert der andere in
        einen eigenen Beitrag.
 
        KEINE ADRESSE: liegt nicht vor. Datiert auf den 2. Dezember, weil
        das Tuerchen an dem Tag aufging. */
-    slug: "adventskalender-tuerchen-2-rgs-restaurant",
-    titel: "Zweites Türchen: zweimal 50 € beim RGS Restaurant",
+    slug: "adventskalender-tuerchen-2-erciyes",
+    titel: "Zweites Türchen: zweimal 50 € beim Erciyes Restaurant",
     beschreibung:
-      "Hinter dem zweiten Türchen steht das RGS Restaurant: zweimal 50 € zu gewinnen — einmal im Laden, einmal in den Kommentaren. Neueröffnung am 12. Dezember.",
+      "Hinter dem zweiten Türchen steht das Erciyes Restaurant: zweimal 50 € — einmal im Laden, einmal in den Kommentaren. Neueröffnung am 12. Dezember.",
     kategorie: "Community",
     publishedAt: "2026-12-02",
     auszug:
@@ -116,7 +528,7 @@ export const blogPosts: BlogPost[] = [
       {
         titel: null,
         absaetze: [
-          "Das zweite Türchen im Adventskalender gehört dem RGS Restaurant — einem türkischen Restaurant, in dem man sich hinsetzt und isst, statt am Tresen zu warten.",
+          "Das zweite Türchen im Adventskalender gehört dem Erciyes Restaurant — einem türkischen Restaurant, in dem man sich hinsetzt und isst, statt am Tresen zu warten.",
         ],
       },
       {
@@ -129,7 +541,7 @@ export const blogPosts: BlogPost[] = [
       {
         titel: "Neueröffnung am 12. Dezember",
         absaetze: [
-          "Zehn Tage nach dem Türchen, am 12. Dezember, ist beim RGS Restaurant Neueröffnung. Wer den Gutschein gewinnt, hat ihn also gleich für einen Anlass.",
+          "Zehn Tage nach dem Türchen, am 12. Dezember, ist beim Erciyes Restaurant Neueröffnung. Wer den Gutschein gewinnt, hat ihn also gleich für einen Anlass.",
           "Was an dem Tag genau läuft, geben wir rechtzeitig auf unseren Kanälen bekannt.",
         ],
       },

@@ -50,6 +50,13 @@ const nextConfig: NextConfig = {
         destination: "/blog/kennys-salzburg-smoothie",
         permanent: true,
       },
+      {
+        /* Das zweite Adventstuerchen stand eine Woche unter dem falschen
+           Betriebsnamen online. Korrigiert am 10.12.2026 auf Erciyes. */
+        source: "/blog/adventskalender-tuerchen-2-rgs-restaurant",
+        destination: "/blog/adventskalender-tuerchen-2-erciyes",
+        permanent: true,
+      },
     ];
   },
 };

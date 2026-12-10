@@ -27,6 +27,10 @@ import { existsSync, readFileSync } from "node:fs";
 import { stats } from "@/lib/site";
 
 let fehler = 0;
+function heuteIso(): string {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" }).format(new Date());
+}
+
 const ok = (b: boolean, t: string) => { console.log((b ? "\u2713" : "\u2717") + " " + t); if (!b) fehler++; };
 
 const heute = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" }).format(new Date());
@@ -311,8 +315,8 @@ ok(!tuerchen1.includes("Teilnahmeschluss") && tuerchen1.includes("bis wann ihr d
 ok(advent.includes("24") && tuerchen1.includes("23 Türchen"),
    "Tuerchen 1 rechnet richtig weiter: 24 minus das erste");
 
-const tuerchen2 = text("adventskalender-tuerchen-2-rgs-restaurant");
-ok(tuerchen2.includes("RGS Restaurant"), "Tuerchen 2 nennt den Betrieb");
+const tuerchen2 = text("adventskalender-tuerchen-2-erciyes");
+ok(tuerchen2.includes("Erciyes Restaurant"), "Tuerchen 2 nennt den Betrieb");
 ok(tuerchen2.includes("je 50 €") && tuerchen2.includes("Kommentaren") && tuerchen2.includes("im Laden"),
    "Tuerchen 2: zwei Gutscheine auf zwei Wegen");
 ok(tuerchen2.includes("12. Dezember"), "Tuerchen 2 nennt den Tag der Neueroeffnung");
@@ -322,6 +326,58 @@ ok(!/stra\u00dfe|gasse|platz/i.test(tuerchen2), "Tuerchen 2 nennt keine erfunden
 ok(!tuerchen2.includes("Teilnahmeschluss"), "Tuerchen 2 behauptet keine Frist");
 ok(tuerchen2.includes("22 Türchen") && tuerchen1.includes("23 Türchen"),
    "Die Tuerchen zaehlen richtig herunter");
+
+/* Alle Tuerchen zaehlen gemeinsam herunter: am Tag N sind 24 - N offen.
+   Einmal falsch abgeschrieben, und der Kalender widerspricht sich selbst. */
+const tuerchenSlugs: Record<number, string> = {
+  1: "adventskalender-tuerchen-1-mozart-car-clean",
+  2: "adventskalender-tuerchen-2-erciyes",
+  3: "adventskalender-tuerchen-3-wolfgangsee",
+  4: "adventskalender-tuerchen-4-level-up",
+  5: "adventskalender-tuerchen-5-zwei-gutscheine",
+  6: "adventskalender-tuerchen-6-gaudicard",
+  7: "adventskalender-tuerchen-7-koi",
+  8: "adventskalender-tuerchen-8-europark",
+  9: "adventskalender-tuerchen-9-reisegutschein",
+  10: "adventskalender-tuerchen-10-ninjas-jetzt",
+};
+for (const [tag, slug] of Object.entries(tuerchenSlugs)) {
+  const n = Number(tag);
+  const post = getBlogPost(slug);
+  ok(!!post, `Tuerchen ${n}: Beitrag ist veroeffentlicht`);
+  ok(post?.publishedAt === `2026-12-${String(n).padStart(2, "0")}`,
+     `Tuerchen ${n}: Datum passt zum Tag (ist: ${post?.publishedAt})`);
+  ok(text(slug).includes(`${24 - n} Türchen`),
+     `Tuerchen ${n}: noch ${24 - n} offen`);
+}
+/* Partner, die in einem Tuerchen vorkommen, stehen auch im Partnernetz. */
+for (const [slug, name] of [
+  ["adventskalender-tuerchen-4-level-up", "Level UP"],
+  ["adventskalender-tuerchen-7-koi", "KOI Salzburg"],
+  ["adventskalender-tuerchen-10-ninjas-jetzt", "Ninjas Jetzt"],
+] as const)
+  ok(partners.some((p) => p.name === name), `${slug}: ${name} ist Partner`);
+
+/* --- Die beiden Eroeffnungen (10.12.) ------------------------------------ */
+const erciyes = text("erciyes-restaurant-neueroeffnung");
+ok(erciyes.includes("12. Dezember") && tuerchen2.includes("12. Dezember"),
+   "Erciyes: Eroeffnungstag steht im Beitrag und im Tuerchen gleich");
+ok(!/stra\u00dfe \d|gasse \d|platz \d/i.test(erciyes), "Erciyes: keine erfundene Adresse");
+const salz2 = text("salz-und-zucker-linzergasse-2-neueroeffnung");
+ok(salz2.includes("Linzergasse 2"), "Salz und Zucker: Adresse steht im Beitrag");
+ok(!/am \d{1,2}\. (Dezember|Jänner)/.test(salz2), "Salz und Zucker: kein erfundener Eroeffnungstag");
+
+/* --- Die neuen Karten ---------------------------------------------------- */
+const erciyesKarte = contentKarten.find((d) => d.id === "event-erciyes-eroeffnung")!;
+ok(!!erciyesKarte && erciyesKarte.text.includes("12. Dezember"), "Karte nennt den Eroeffnungstag");
+const salzKarte = contentKarten.find((d) => d.id === "gastro-salz-und-zucker-linzergasse")!;
+ok(!!salzKarte && salzKarte.text.includes("Linzergasse 2"), "Karte nennt den neuen Standort");
+for (const k of [erciyesKarte, salzKarte])
+  ok(existsSync(`public${k.bild}`), `Bild der Karte liegt vor (${k.bild})`);
+/* Eine Karte, die einen Tag ankuendigt, darf nach dem Tag nicht so stehen
+   bleiben — dieselbe Falle wie bei Naya und Novaluna. */
+if (heuteIso() > "2026-12-12")
+  console.log("  ! Die Erciyes-Karte kuendigt den 12.12. noch an — umschreiben oder ersetzen");
 
 /* --- Der Datenschutz-Beitrag darf der Datenschutzerklaerung nicht widersprechen */
 const dsq = readFileSync("src/app/datenschutz/page.tsx", "utf8");

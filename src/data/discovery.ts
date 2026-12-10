@@ -108,6 +108,38 @@ export const contentKarten: ContentKarte[] = [
     demo: false,
   },
   {
+    /* Neueroeffnung Erciyes am 12.12.2026. Cover ist ein Standbild aus dem
+       Grand-Opening-Reel (Emre, 10.12.), auf 4:5 beschnitten; die Angaben
+       auf der Karte stehen so im Reel und auf der Leuchtschrift.
+
+       NACH DEM 12.12.: Diese Karte kuendigt einen Tag an. Ist er vorbei,
+       gehoert sie umgeschrieben oder ersetzt — wie bei Naya und Novaluna.
+       pruefe-blog.mts erinnert daran. */
+    id: "event-erciyes-eroeffnung",
+    kategorie: "Event",
+    titel: "Neueröffnung: Erciyes Restaurant",
+    text: "Am 12. Dezember sperrt das Erciyes Restaurant neu auf — Frühstück, türkische Küche, Café. Zur Eröffnung gibt es 50 % auf alle Speisen.",
+    bild: "/images/erciyes-eroeffnung.jpg",
+    alt: "Beleuchteter Eingang des Erciyes Restaurant bei Nacht mit Leuchtschrift über der Tür",
+    video: null,
+    url: null,
+    demo: false,
+  },
+  {
+    /* Salz und Zucker, neuer Standort Linzergasse 2 (Emre, 10.12.2026).
+       Der Eroeffnungstag steht weiterhin nicht fest und deshalb auch nicht
+       auf der Karte. */
+    id: "gastro-salz-und-zucker-linzergasse",
+    kategorie: "Gastro",
+    titel: "Salz und Zucker: neuer Standort",
+    text: "Die Bäckerei Salz und Zucker eröffnet in der Linzergasse 2, direkt an der Staatsbrücke. Der Tag steht noch nicht fest — er kommt zuerst auf unseren Kanälen.",
+    bild: "/images/salz-und-zucker-auslage.jpg",
+    alt: "Hand mit Zange nimmt ein Schoko-Croissant aus der Auslage einer Bäckerei",
+    video: null,
+    url: null,
+    demo: false,
+  },
+  {
     /* Seit 30.10.2026 an der Stelle, an der bis dahin der Novaluna-Rueckblick
        stand (Emres Wunsch vom selben Tag). Der Beitrag dazu bleibt im Blog
        unter /blog/800-doener-novaluna-eroeffnung — er ist nur nicht mehr
