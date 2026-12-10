@@ -88,29 +88,10 @@ export const contentKarten: ContentKarte[] = [
    * ==========================================================================
    */
   {
-    /* Cover von Emre am 18.09.2026 geliefert: Fruehlingsrollen mit Sauce,
-       auf 4:5 zugeschnitten wie alle Cover dieser Reihe.
-
-       Bedingungen wortwoertlich von Emre (18.09.2026): unbefristet, ab 10 EUR
-       Bestellwert, NUR bei Abholung im Laden, der Code wird dort genannt.
-       Keine Lieferung - das stand in der ersten Fassung anders und war
-       falsch. Wer wegen einer Bedingung hinfaehrt, die es nicht gibt, kommt
-       kein zweites Mal. */
-    id: "gastro-mr-wen",
-    kategorie: "Gastro",
-    titel: "Mr. Wen Salzburg",
-    text: "Gratis Frühlingsrollen ab 10 € Bestellwert — Mr. Wen folgen, den Code beim Bestellen nennen, nur bei Abholung im Laden. In Maxglan, Mirabell, Kaigasse und Himmelreich.",
-    bild: "/images/mr-wen-fruehlingsrollen.jpg",
-    alt: "Frühlingsrolle mit Stäbchen über einer Schale süßsaurer Sauce, daneben weitere Rollen auf dunklem Teller",
-    code: "SALZBURG SUCHT",
-    video: null,
-    url: null,
-    demo: false,
-  },
-  {
     /* Neueroeffnung Erciyes am 12.12.2026. Cover ist ein Standbild aus dem
-       Grand-Opening-Reel (Emre, 10.12.), auf 4:5 beschnitten; die Angaben
-       auf der Karte stehen so im Reel und auf der Leuchtschrift.
+       Grand-Opening-Reel (Emre, 10.12.), auf 4:5 beschnitten — auf Emres
+       Wunsch der Innenraum statt des naechtlichen Eingangs. Tag, Adresse
+       und die 50 % stehen so auf der Endkarte des Reels.
 
        NACH DEM 12.12.: Diese Karte kuendigt einen Tag an. Ist er vorbei,
        gehoert sie umgeschrieben oder ersetzt — wie bei Naya und Novaluna.
@@ -118,21 +99,21 @@ export const contentKarten: ContentKarte[] = [
     id: "event-erciyes-eroeffnung",
     kategorie: "Event",
     titel: "Neueröffnung: Erciyes Restaurant",
-    text: "Am 12. Dezember sperrt das Erciyes Restaurant neu auf — Frühstück, türkische Küche, Café. Zur Eröffnung gibt es 50 % auf alle Speisen.",
+    text: "Am Samstag, 12. Dezember, sperrt das Erciyes Restaurant in der Elisabethstraße 8b neu auf — Frühstück, türkische Küche, Café. Zur Eröffnung 50 % auf alle Speisen.",
     bild: "/images/erciyes-eroeffnung.jpg",
-    alt: "Beleuchteter Eingang des Erciyes Restaurant bei Nacht mit Leuchtschrift über der Tür",
+    alt: "Innenraum des Erciyes Restaurant: gedeckter Holztisch mit grünen Samtstühlen vor einer Marmorwand, daneben ein Kinderhochstuhl",
     video: null,
     url: null,
     demo: false,
   },
   {
     /* Salz und Zucker, neuer Standort Linzergasse 2 (Emre, 10.12.2026).
-       Der Eroeffnungstag steht weiterhin nicht fest und deshalb auch nicht
-       auf der Karte. */
+       Seit 10.12.2026 offen — Emre am Eroeffnungstag selbst. Die Karte sagt
+       deshalb "hat aufgesperrt" und nicht mehr "eroeffnet". */
     id: "gastro-salz-und-zucker-linzergasse",
     kategorie: "Gastro",
-    titel: "Salz und Zucker: neuer Standort",
-    text: "Die Bäckerei Salz und Zucker eröffnet in der Linzergasse 2, direkt an der Staatsbrücke. Der Tag steht noch nicht fest — er kommt zuerst auf unseren Kanälen.",
+    titel: "Salz und Zucker: jetzt in der Linzergasse",
+    text: "Die Bäckerei Salz und Zucker hat in der Linzergasse 2 aufgesperrt, direkt an der Staatsbrücke. Seit 10. Dezember ist offen.",
     bild: "/images/salz-und-zucker-auslage.jpg",
     alt: "Hand mit Zange nimmt ein Schoko-Croissant aus der Auslage einer Bäckerei",
     video: null,
@@ -151,15 +132,19 @@ export const contentKarten: ContentKarte[] = [
        vieren gilt. Erzeugt mit sharp aus einem SVG in den Markenfarben,
        4:5 wie alle Karten dieser Reihe.
 
-       Die vier Namen stehen im Bild UND im Text — pruefe-blog.mts haelt sie
-       mit dem Uebersichtsbeitrag zusammen. Kommt ein Betrieb dazu, muss das
-       Bild neu erzeugt werden; sonst stimmt die Karte nicht mehr. */
+       Die Namen stehen im Bild UND im Text — pruefe-blog.mts haelt sie mit
+       dem Uebersichtsbeitrag zusammen. Aendert sich die Liste, muss das Bild
+       neu erzeugt werden; sonst stimmt die Karte nicht mehr.
+
+       10.12.2026: Mr. Wen und KOI sind raus (Emres Ansage), die eigene
+       Mr.-Wen-Karte ebenso. Die Einzelbeitraege bleiben erreichbar und
+       sagen dort, dass die Aktion beendet ist. */
     id: "aktion-code-salzburg-sucht",
     kategorie: "Aktion",
     titel: "Gratis dazu mit dem Code",
-    text: "Frühlingsrollen bei Mr. Wen, Edamame bei Soja, ein mittlerer Smoothie bei Kennys und bei KOI ein Getränk, das nicht auf der Karte steht — den Code einfach beim Bestellen nennen.",
+    text: "Edamame gratis bei Soja, ein mittlerer Smoothie bei Kennys — den Code einfach beim Bestellen nennen.",
     bild: "/images/code-salzburg-sucht.png",
-    alt: "Grafik in Hellblau mit dem Rabattcode SALZBURG SUCHT und den Namen Mr. Wen, Soja, Kennys und KOI",
+    alt: "Grafik in Hellblau mit dem Rabattcode SALZBURG SUCHT und den Namen Soja und Kennys",
     code: "SALZBURG SUCHT",
     video: null,
     url: null,

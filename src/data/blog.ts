@@ -152,7 +152,7 @@ export const blogPosts: BlogPost[] = [
         titel: "Zwei Personen, keine Rechnung im Kopf",
         absaetze: [
           "Das ist der Gewinn, bei dem man wirklich etwas davon hat: zu zweit hingehen und bestellen, ohne mitzurechnen.",
-          "KOI kennt ihr vielleicht schon von unserem Rabattcode — dort gibt es mit SALZBURG SUCHT ein Getränk gratis, das auf der Karte gar nicht steht.",
+          "KOI in der Rainerstraße kennt ihr vielleicht schon von unseren Kanälen — dort haben wir im Herbst die Aktion mit dem Getränk gemacht, das auf keiner Karte stand.",
         ],
       },
       {
@@ -297,8 +297,11 @@ export const blogPosts: BlogPost[] = [
        Döner" stehen als Einblendung im Reel. Das Reel ist eine v01 —
        wenn sich daran etwas aendert, aendert sich dieser Text mit.
 
-       KEINE ADRESSE: liegt nicht vor. Das Cover ist ein Standbild aus
-       demselben Reel, auf 4:5 beschnitten. */
+       ADRESSE aus der Endkarte desselben Reels: "Elisabethstrasse 8b,
+       5020 Salzburg", zusammen mit "Grand Opening Samstag 12.12." und
+       "-50 % auf alle Speisen". Das Cover ist ein Standbild aus dem Reel,
+       auf 4:5 beschnitten — seit 10.12. der Innenraum statt des Eingangs
+       bei Nacht (Emres Wunsch). */
     slug: "erciyes-restaurant-neueroeffnung",
     titel: "Erciyes Restaurant: Neueröffnung am 12. Dezember",
     beschreibung:
@@ -309,7 +312,7 @@ export const blogPosts: BlogPost[] = [
       "Am Samstag sperrt das Erciyes Restaurant neu auf — mit einem Eröffnungsangebot, das man sich im Kalender anstreichen sollte.",
     cover: {
       bild: "/images/erciyes-eroeffnung.jpg",
-      alt: "Beleuchteter Eingang des Erciyes Restaurant bei Nacht, darüber die Leuchtschrift „Erciyes Restaurant — Frühstück, Türkische Küche, Café“",
+      alt: "Innenraum des Erciyes Restaurant: gedeckter Holztisch mit grünen Samtstühlen vor einer Marmorwand, daneben ein Kinderhochstuhl",
       breite: 1080,
       hoehe: 1350,
     },
@@ -317,7 +320,7 @@ export const blogPosts: BlogPost[] = [
       {
         titel: null,
         absaetze: [
-          "Am 12. Dezember eröffnet das Erciyes Restaurant neu. Über dem Eingang steht in drei Worten, worum es geht: Frühstück, türkische Küche, Café.",
+          "Am Samstag, dem 12. Dezember, eröffnet das Erciyes Restaurant neu — in der Elisabethstraße 8b in Salzburg. Über dem Eingang steht in drei Worten, worum es geht: Frühstück, türkische Küche, Café.",
         ],
       },
       {
@@ -335,6 +338,12 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        titel: "Wo es ist",
+        absaetze: [
+          "Elisabethstraße 8b, 5020 Salzburg — also in der Elisabeth-Vorstadt, ein paar Minuten vom Hauptbahnhof.",
+        ],
+      },
+      {
         titel: "Und das zweite Türchen",
         absaetze: [
           "Erciyes war schon im Adventskalender: Hinter dem zweiten Türchen am 2. Dezember standen zwei Gutscheine über je 50 €. Die Eröffnung ist jetzt der passende Anlass, einen davon einzulösen.",
@@ -345,17 +354,17 @@ export const blogPosts: BlogPost[] = [
   {
     /* Salz und Zucker, Neueroeffnung Linzergasse 2 — angesagt von Emre am
        10.12.2026. Der Beitrag vom 27.08. hatte das Datum offengelassen
-       ("steht noch nicht fest"); jetzt steht der Ort fest, der TAG weiter
-       nicht. Deshalb steht hier keiner. Cover ist das vorhandene Foto aus
-       der Auslage. */
+       ("steht noch nicht fest"). Seit 10.12.2026 ist offen — Emre am
+       Eroeffnungstag selbst. Cover ist das vorhandene Foto aus der
+       Auslage. */
     slug: "salz-und-zucker-linzergasse-2-neueroeffnung",
-    titel: "Salz und Zucker eröffnet in der Linzergasse 2",
+    titel: "Salz und Zucker hat in der Linzergasse 2 aufgesperrt",
     beschreibung:
-      "Die Bäckerei Salz und Zucker bekommt einen neuen Standort in der Linzergasse 2 — mitten in der Neustadt, wo die Frequenz ohnehin ist.",
+      "Die Bäckerei Salz und Zucker hat ihren neuen Standort in der Linzergasse 2 aufgesperrt — mitten in der Neustadt, wo die Frequenz ohnehin ist.",
     kategorie: "Gastro",
     publishedAt: "2026-12-10",
     auszug:
-      "Aus dem angekündigten Standort wird einer mit Hausnummer: Linzergasse 2.",
+      "Aus dem angekündigten Standort ist ein offener geworden: Linzergasse 2, seit heute.",
     cover: {
       bild: "/images/salz-und-zucker-auslage.jpg",
       alt: "Hand mit Zange nimmt ein Schoko-Croissant aus der Auslage einer Bäckerei, dahinter weitere Gebäckstücke",
@@ -366,7 +375,7 @@ export const blogPosts: BlogPost[] = [
       {
         titel: null,
         absaetze: [
-          "Im August haben wir über den geplanten Standort der Bäckerei Salz und Zucker in der Linzergasse geschrieben — ohne Hausnummer und ohne Datum, weil beides noch nicht feststand. Die Hausnummer steht jetzt fest: Linzergasse 2.",
+          "Im August haben wir über den geplanten Standort der Bäckerei Salz und Zucker in der Linzergasse geschrieben — ohne Hausnummer und ohne Datum, weil beides noch nicht feststand. Jetzt steht beides fest, und zwar gleichzeitig: Linzergasse 2, und seit heute ist offen. Der 10. Dezember war der erste Tag.",
         ],
       },
       {
@@ -377,9 +386,9 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        titel: "Wann aufgesperrt wird",
+        titel: "Am ersten Tag",
         absaetze: [
-          "Den genauen Tag sagen wir, sobald er feststeht — und nicht vorher. Wer es als Erstes erfahren will, folgt uns auf Instagram oder TikTok; dort kommt die Ankündigung zuerst.",
+          "Die ersten Tage einer Bäckerei sind die, an denen sich entscheidet, wer wiederkommt. Wer in der Ecke unterwegs ist, schaut also am besten gleich vorbei, solange die Auslage noch voll ist.",
         ],
       },
     ],
@@ -704,7 +713,8 @@ export const blogPosts: BlogPost[] = [
       {
         titel: "Laufend: vier Aktionen mit einem Code",
         absaetze: [
-          "Bei Mr. Wen gibt es ab 10 € Bestellwert gratis Frühlingsrollen — bei Abholung im Laden, und ihr müsst Mr. Wen folgen. Bei Soja kommen Edamame gratis zur Bestellung dazu, bei Kennys ein mittlerer Smoothie, und bei KOI in der Rainerstraße ein Getränk, das auf der Karte gar nicht steht.",
+          "Stand Dezember 2026: Die Aktionen bei Mr. Wen und KOI sind beendet. Was mit dem Code noch gilt, steht in unserer Übersicht.",
+          "Bei Mr. Wen gab es ab 10 € Bestellwert gratis Frühlingsrollen — bei Abholung im Laden, und man musste Mr. Wen folgen. Bei Soja kommen Edamame gratis zur Bestellung dazu, bei Kennys ein mittlerer Smoothie, und bei KOI in der Rainerstraße gab es ein Getränk, das auf der Karte gar nicht stand.",
           "Der Code ist überall derselbe: SALZBURG SUCHT, einfach beim Bestellen nennen. Was ihr dafür jeweils bekommt, steht ausführlich in unserem Beitrag zu allen Vorteilen.",
         ],
       },
@@ -797,23 +807,16 @@ export const blogPosts: BlogPost[] = [
     slug: "code-salzburg-sucht-vorteile",
     titel: "Das bekommt ihr mit dem Code SALZBURG SUCHT",
     beschreibung:
-      "Mr. Wen, Soja, Kennys und KOI: Was euch der Code SALZBURG SUCHT in Salzburg bringt — Frühlingsrollen, Edamame, Smoothie und ein Getränk ohne Karte.",
+      "Soja und Kennys: Was euch der Code SALZBURG SUCHT in Salzburg gerade bringt — gratis Edamame zur Bestellung und einen mittleren Smoothie.",
     kategorie: "Gastro",
     publishedAt: "2026-10-30",
     auszug:
-      "Vier Betriebe, zwei Wörter: Was ihr in Salzburg gerade gratis dazubekommt, wenn ihr an der Theke den Code nennt.",
+      "Zwei Wörter an der Theke, und es kommt etwas gratis dazu. Was gerade wo gilt.",
     abschnitte: [
       {
         titel: null,
         absaetze: [
-          "Es ist immer derselbe Satz: SALZBURG SUCHT. Vier Salzburger Betriebe geben darauf gerade etwas gratis zu eurer Bestellung dazu — bei jedem etwas anderes. Hier steht alles auf einer Seite, damit ihr nicht vier Beiträge durchgehen müsst.",
-        ],
-      },
-      {
-        titel: "Mr. Wen: Frühlingsrollen",
-        absaetze: [
-          "Gratis Frühlingsrollen ab einem Bestellwert von 10 €, nur bei Abholung im Laden. Zwei Dinge sind nötig: Mr. Wen auf Social Media folgen und den Code beim Bestellen nennen.",
-          "Mr. Wen gibt es viermal in der Stadt — in Maxglan, beim Mirabellplatz, in der Kaigasse und im Himmelreich. Eine Befristung gibt es derzeit nicht.",
+          "Es ist immer derselbe Satz: SALZBURG SUCHT. Salzburger Betriebe geben darauf etwas gratis zu eurer Bestellung dazu — bei jedem etwas anderes. Hier steht, was gerade gilt.",
         ],
       },
       {
@@ -831,17 +834,16 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        titel: "KOI: das Getränk ohne Karte",
+        titel: "Was ihr dafür tun müsst",
         absaetze: [
-          "Bei KOI in der Rainerstraße bekommt ihr mit dem Code ein Getränk gratis, das auf der Karte gar nicht steht. Was es ist, erfahrt ihr nur im Laden.",
-          "Auch hier verlosen wir einen Gutschein über 50 €, wenn ihr KOI Salzburg und Salzburgsucht auf Instagram und TikTok folgt.",
+          "Den Code beim Bestellen nennen. Das ist alles — es gibt keine Karte zum Vorzeigen, kein Formular und keine Anmeldung. Bei den Gewinnspielen kommt dazu, dass ihr beiden Konten folgt.",
+          "Die Aktionen laufen bei den Betrieben selbst, die Verlosungen über unsere Kanäle. Dort steht auch, bis wann ihr jeweils mitmachen könnt und wer gewonnen hat.",
         ],
       },
       {
-        titel: "Was ihr dafür tun müsst",
+        titel: "Beendet",
         absaetze: [
-          "Den Code beim Bestellen nennen. Das ist alles — es gibt keine Karte zum Vorzeigen, kein Formular und keine Anmeldung. Bei Mr. Wen kommt das Folgen dazu, bei den Gewinnspielen das Folgen beider Konten.",
-          "Die Aktionen laufen bei den Betrieben selbst, die Verlosungen über unsere Kanäle. Dort steht auch, bis wann ihr jeweils mitmachen könnt und wer gewonnen hat.",
+          "Nicht mehr dabei sind Mr. Wen und KOI. Beide Aktionen sind seit Dezember beendet; die Beiträge dazu stehen weiterhin hier im Blog, damit niemand umsonst hinfährt.",
         ],
       },
       {
@@ -914,7 +916,8 @@ export const blogPosts: BlogPost[] = [
       {
         titel: null,
         absaetze: [
-          "KOI in der Rainerstraße gehört zu den Betrieben in unserem Partnernetz. Was dort jetzt läuft, ist die vielleicht ungewöhnlichste Aktion, die wir bisher angekündigt haben.",
+          "Diese Aktion ist beendet. Der Beitrag bleibt stehen, damit niemand wegen etwas hinfährt, das es nicht mehr gibt — was mit dem Code SALZBURG SUCHT noch gilt, steht in unserer Übersicht.",
+          "KOI in der Rainerstraße gehört zu den Betrieben in unserem Partnernetz. Was dort lief, war die vielleicht ungewöhnlichste Aktion, die wir angekündigt haben.",
         ],
       },
       {
@@ -977,7 +980,7 @@ export const blogPosts: BlogPost[] = [
       {
         titel: "Warum immer derselbe Code",
         absaetze: [
-          "SALZBURG SUCHT ist bei allen unseren Partnerbetrieben derselbe Satz — bei Kennys, bei Soja, bei KOI, bei Mr. Wen. Ihr müsst euch also nichts merken außer diesen zwei Wörtern, und die kennt ihr schon.",
+          "SALZBURG SUCHT ist bei allen unseren Partnerbetrieben derselbe Satz — bei Kennys genauso wie bei Soja. Ihr müsst euch also nichts merken außer diesen zwei Wörtern, und die kennt ihr schon.",
           "Was ihr dafür bekommt, ist je Betrieb verschieden. Was gerade läuft, steht hier im Blog und auf der Startseite.",
         ],
       },
@@ -1131,7 +1134,8 @@ export const blogPosts: BlogPost[] = [
       {
         titel: "Laufend: gratis Frühlingsrollen bei Mr. Wen",
         absaetze: [
-          "Mit dem Rabattcode SALZBURG SUCHT gibt es bei Mr. Wen ab einem Bestellwert von 10 € Frühlingsrollen gratis dazu. Der Code gilt bei Abholung im Laden — ihr nennt ihn einfach beim Bestellen.",
+          "Stand Dezember 2026: Die Aktionen bei Mr. Wen und KOI sind beendet. Was mit dem Code noch gilt, steht in unserer Übersicht.",
+          "Mit dem Rabattcode SALZBURG SUCHT gab es bei Mr. Wen ab einem Bestellwert von 10 € Frühlingsrollen gratis dazu. Der Code galt bei Abholung im Laden — man nannte ihn einfach beim Bestellen.",
           "Mr. Wen gibt es viermal in Salzburg: in Maxglan, beim Mirabellplatz, in der Kaigasse und im Himmelreich. Eine Befristung gibt es für diese Aktion bislang nicht.",
         ],
       },
@@ -1395,7 +1399,8 @@ export const blogPosts: BlogPost[] = [
       {
         titel: null,
         absaetze: [
-          "Mr. Wen gehört zu den Betrieben, mit denen wir zusammenarbeiten. Wer in Salzburg asiatisch essen will, kommt an dem Namen inzwischen schwer vorbei — es gibt ihn gleich viermal in der Stadt.",
+          "Diese Aktion ist beendet. Der Beitrag bleibt stehen, damit niemand wegen etwas hinfährt, das es nicht mehr gibt — was mit dem Code SALZBURG SUCHT noch gilt, steht in unserer Übersicht.",
+          "Mr. Wen gehört zu den Betrieben, mit denen wir zusammengearbeitet haben. Wer in Salzburg asiatisch essen will, kommt an dem Namen schwer vorbei — es gibt ihn gleich viermal in der Stadt.",
         ],
       },
       {

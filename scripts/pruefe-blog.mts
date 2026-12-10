@@ -31,6 +31,8 @@ function heuteIso(): string {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" }).format(new Date());
 }
 
+const CODE = "SALZBURG SUCHT";
+
 const ok = (b: boolean, t: string) => { console.log((b ? "\u2713" : "\u2717") + " " + t); if (!b) fehler++; };
 
 const heute = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" }).format(new Date());
@@ -136,8 +138,8 @@ ok(!contentKarten.some((d) => d.id === "event-novaluna-doener"),
 /* Die Code-Karte nennt vier Betriebe — im Text und im Bild. Weicht sie vom
    Uebersichtsbeitrag ab, ist eine der beiden Stellen veraltet. */
 const codeKarte = contentKarten.find((d) => d.id === "aktion-code-salzburg-sucht")!;
-ok(!!codeKarte && codeKarte.code === "SALZBURG SUCHT", "Code-Karte traegt den Code");
-for (const name of ["Mr. Wen", "Soja", "Kennys", "KOI"])
+ok(!!codeKarte && codeKarte.code === CODE, "Code-Karte traegt den Code");
+for (const name of ["Soja", "Kennys"])
   ok(codeKarte.text.includes(name) && codeKarte.alt.includes(name), `Code-Karte nennt ${name} in Text und Bildbeschreibung`);
 ok(existsSync(`public${codeKarte.bild}`), `Bild der Code-Karte liegt vor (${codeKarte.bild})`);
 /* Kein Fehler, aber ein Hinweis: Platzhalterbilder sollen nicht liegen
@@ -168,11 +170,13 @@ ok(anzeige.includes("Voll- oder Teilzeit") && echte.some((j) => j.employmentType
    "Stellenbeitrag: Anstellungsart stimmt mit dem Inserat ueberein");
 
 const wen = text("mr-wen-salzburg");
-const wenKarte = contentKarten.find((d) => d.id === "gastro-mr-wen")!;
-ok(wen.includes(wenKarte.code!) && wenKarte.code === "SALZBURG SUCHT", "Mr.-Wen-Beitrag: Code wie auf der Karte");
-for (const ort of ["Maxglan", "Mirabell", "Kaigasse", "Himmelreich"])
-  ok(wen.includes(ort) && wenKarte.text.includes(ort), `Mr.-Wen-Beitrag: Standort ${ort} steht auch auf der Karte`);
-ok(wen.includes("Abholung im Laden") && wenKarte.text.includes("Abholung im Laden"), "Mr.-Wen-Beitrag: nur Abholung, wie auf der Karte");
+/* Mr. Wen und KOI sind seit 10.12.2026 aus den laufenden Aktionen raus.
+   Die Beitraege bleiben erreichbar und muessen das selbst sagen. */
+ok(wen.includes("Diese Aktion ist beendet"), "Mr.-Wen-Beitrag sagt, dass die Aktion beendet ist");
+ok(!contentKarten.some((d) => d.id === "gastro-mr-wen"), "Mr.-Wen-Karte ist von der Startseite genommen");
+for (const k of contentKarten)
+  ok(!k.text.includes("Mr. Wen") && !k.text.includes("KOI"),
+     `Keine Karte nennt noch Mr. Wen oder KOI (${k.id})`);
 
 const umlandText = text("salzburg-umland-flachgau-tennengau");
 ok(umlandText.includes("sieben im Umland") && verstecke.filter((v) => v.gebiet === "umland").length === 7,
@@ -217,7 +221,9 @@ ok(/Planung und Ablauf lagen bei Salzburgsucht/.test(doenerRueckblick) &&
    "Rueckblick nennt Planung, Dreh und Sicherheitspersonal als Leistung");
 
 const oktober = text("salzburg-im-oktober-2026");
-ok(oktober.includes(wenKarte.code!), "Monatsuebersicht nennt den Mr.-Wen-Code wie auf der Karte");
+ok(oktober.includes(CODE), "Monatsuebersicht nennt den Code");
+ok(oktober.includes("Die Aktionen bei Mr. Wen und KOI sind beendet"),
+   "Oktoberuebersicht sagt, dass die Aktionen beendet sind");
 ok(oktober.includes("37 Verstecke") && verstecke.length === 37, "Monatsuebersicht: 37 Verstecke");
 for (const ort of ["Maxglan", "Mirabell", "Kaigasse", "Himmelreich"])
   ok(oktober.includes(ort), `Monatsuebersicht nennt Standort ${ort}`);
@@ -229,7 +235,8 @@ const soja = text("soja-salzburg-edamame");
 const koi = text("koi-salzburg-gratis-getraenk");
 const kennys = text("kennys-salzburg-smoothie");
 for (const [name, t] of [["Soja", soja], ["KOI", koi], ["Kennys", kennys]] as const)
-  ok(t.includes(wenKarte.code!), `${name}-Beitrag nennt denselben Code wie die Karte`);
+  ok(t.includes(CODE), `${name}-Beitrag nennt den Code`);
+ok(koi.includes("Diese Aktion ist beendet"), "KOI-Beitrag sagt, dass die Aktion beendet ist");
 ok(soja.includes("Edamame") && soja.includes("50 €"), "Soja-Beitrag: Edamame und 50-Euro-Gutschein");
 ok(koi.includes("Rainerstraße") && partners.some((p) => p.name === "KOI Salzburg"),
    "KOI-Beitrag: Partner existiert, Standort wie in den Partnerdaten");
@@ -238,26 +245,26 @@ ok(koi.includes("nicht auf der Karte") && koi.includes("50 €"), "KOI-Beitrag: 
    Abschreiben von einem Beitrag in den naechsten. */
 ok(kennys.includes("je 25 €") && !kennys.includes("50 €"), "Kennys-Beitrag: zweimal 25 €, kein 50-Euro-Gutschein");
 ok(kennys.includes("mittleren Smoothie"), "Kennys-Beitrag: mittlerer Smoothie");
-ok(wen.includes("folgen") && wenKarte.text.includes("folgen"),
-   "Mr.-Wen-Beitrag und Karte nennen beide das Folgen als Bedingung");
+ok(wen.includes("folgen"), "Mr.-Wen-Beitrag nennt das Folgen als damalige Bedingung");
 
 /* --- Uebersicht ueber die Code-Aktionen ---------------------------------
    Der Sammelbeitrag wiederholt Konditionen, die anderswo stehen. Genau das
    ist die Stelle, an der etwas still falsch wird, wenn sich eine Aktion
    aendert — also wird jede Angabe gegen den Einzelbeitrag geprueft. */
 const uebersicht = text("code-salzburg-sucht-vorteile");
-ok(uebersicht.includes(wenKarte.code!), "Uebersicht nennt den Code wie auf der Karte");
-for (const name of ["Mr. Wen", "Soja", "Kennys", "KOI"])
+ok(uebersicht.includes(CODE), "Uebersicht nennt den Code");
+for (const name of ["Soja", "Kennys"])
   ok(uebersicht.includes(name), `Uebersicht nennt ${name}`);
-ok(uebersicht.includes("Frühlingsrollen") && wen.includes("Frühlingsrollen"), "Uebersicht/Mr. Wen: Frühlingsrollen");
-ok(uebersicht.includes("10 €") && wen.includes("10 €"), "Uebersicht/Mr. Wen: Bestellwert 10 €");
-ok(uebersicht.includes("Abholung im Laden") && wen.includes("Abholung im Laden"), "Uebersicht/Mr. Wen: nur Abholung");
+/* Mr. Wen und KOI duerfen nur noch unter "Beendet" vorkommen, nicht mehr
+   als laufende Aktion. */
+ok(uebersicht.includes("Nicht mehr dabei sind Mr. Wen und KOI"),
+   "Uebersicht nennt Mr. Wen und KOI als beendet");
+ok(!uebersicht.includes("Frühlingsrollen") && !uebersicht.includes("Getränk"),
+   "Uebersicht beschreibt die beendeten Aktionen nicht mehr");
 ok(uebersicht.includes("Edamame") && soja.includes("Edamame"), "Uebersicht/Soja: Edamame");
 ok(uebersicht.includes("mittlerer Smoothie") && kennys.includes("mittleren Smoothie"), "Uebersicht/Kennys: mittlerer Smoothie");
 ok(uebersicht.includes("je 25 €") && kennys.includes("je 25 €"), "Uebersicht/Kennys: zweimal 25 €");
-ok(uebersicht.includes("Rainerstraße") && koi.includes("Rainerstraße"), "Uebersicht/KOI: Rainerstraße");
-ok(uebersicht.includes("auf der Karte gar nicht steht") && koi.includes("auf der Karte gar nicht zu finden ist"),
-   "Uebersicht/KOI: Getraenk steht auf keiner Karte");
+
 for (const s of ["mr-wen-salzburg", "soja-salzburg-edamame", "kennys-salzburg-smoothie", "koi-salzburg-gratis-getraenk"])
   ok(!!getBlogPost(s), `Uebersicht: Einzelbeitrag ${s} ist veroeffentlicht`);
 
@@ -265,7 +272,9 @@ for (const s of ["mr-wen-salzburg", "soja-salzburg-edamame", "kennys-salzburg-sm
    Die Monatsuebersicht wiederholt Konditionen, Stellen und Zahlen, die
    anderswo stehen — also wird jede gegen ihre Quelle geprueft. */
 const november = text("salzburg-im-november-2026");
-ok(november.includes(wenKarte.code!), "Novemberuebersicht nennt den Code wie auf der Karte");
+ok(november.includes(CODE), "Novemberuebersicht nennt den Code");
+ok(november.includes("Die Aktionen bei Mr. Wen und KOI sind beendet"),
+   "Novemberuebersicht sagt, dass die Aktionen beendet sind");
 for (const name of ["Mr. Wen", "Soja", "Kennys", "KOI"])
   ok(november.includes(name), `Novemberuebersicht nennt ${name}`);
 ok(november.includes("37 Verstecke") && verstecke.length === 37, "Novemberuebersicht: 37 Verstecke");
@@ -358,15 +367,6 @@ for (const [slug, name] of [
 ] as const)
   ok(partners.some((p) => p.name === name), `${slug}: ${name} ist Partner`);
 
-/* --- Die beiden Eroeffnungen (10.12.) ------------------------------------ */
-const erciyes = text("erciyes-restaurant-neueroeffnung");
-ok(erciyes.includes("12. Dezember") && tuerchen2.includes("12. Dezember"),
-   "Erciyes: Eroeffnungstag steht im Beitrag und im Tuerchen gleich");
-ok(!/stra\u00dfe \d|gasse \d|platz \d/i.test(erciyes), "Erciyes: keine erfundene Adresse");
-const salz2 = text("salz-und-zucker-linzergasse-2-neueroeffnung");
-ok(salz2.includes("Linzergasse 2"), "Salz und Zucker: Adresse steht im Beitrag");
-ok(!/am \d{1,2}\. (Dezember|Jänner)/.test(salz2), "Salz und Zucker: kein erfundener Eroeffnungstag");
-
 /* --- Die neuen Karten ---------------------------------------------------- */
 const erciyesKarte = contentKarten.find((d) => d.id === "event-erciyes-eroeffnung")!;
 ok(!!erciyesKarte && erciyesKarte.text.includes("12. Dezember"), "Karte nennt den Eroeffnungstag");
@@ -378,6 +378,17 @@ for (const k of [erciyesKarte, salzKarte])
    bleiben — dieselbe Falle wie bei Naya und Novaluna. */
 if (heuteIso() > "2026-12-12")
   console.log("  ! Die Erciyes-Karte kuendigt den 12.12. noch an — umschreiben oder ersetzen");
+
+/* --- Die beiden Eroeffnungen (10.12.) ------------------------------------ */
+const erciyes = text("erciyes-restaurant-neueroeffnung");
+ok(erciyes.includes("12. Dezember") && tuerchen2.includes("12. Dezember"),
+   "Erciyes: Eroeffnungstag steht im Beitrag und im Tuerchen gleich");
+ok(erciyes.includes("Elisabethstraße 8b") && erciyesKarte.text.includes("Elisabethstraße 8b"),
+   "Erciyes: Adresse steht im Beitrag und auf der Karte gleich");
+const salz2 = text("salz-und-zucker-linzergasse-2-neueroeffnung");
+ok(salz2.includes("Linzergasse 2"), "Salz und Zucker: Adresse steht im Beitrag");
+ok(salz2.includes("10. Dezember") && salzKarte.text.includes("10. Dezember"),
+   "Salz und Zucker: Eroeffnungstag im Beitrag und auf der Karte gleich");
 
 /* --- Der Datenschutz-Beitrag darf der Datenschutzerklaerung nicht widersprechen */
 const dsq = readFileSync("src/app/datenschutz/page.tsx", "utf8");
