@@ -68,6 +68,10 @@ export type ContentKarte = {
   demo: boolean;
 };
 
+/* 10.12.2026: Die Karte zum Rabattcode ist raus (Emres Ansage). Erst
+   fielen Mr. Wen und KOI weg, dann die Karte selbst. Die Beitraege zum Code
+   bleiben im Blog erreichbar; das Kartenbild liegt weiterhin unter
+   public/images/code-salzburg-sucht.png, falls die Reihe zurueckkommt. */
 export const contentKarten: ContentKarte[] = [
   /**
    * ==========================================================================
@@ -116,36 +120,6 @@ export const contentKarten: ContentKarte[] = [
     text: "Die Bäckerei Salz und Zucker hat in der Linzergasse 2 aufgesperrt, direkt an der Staatsbrücke. Seit 10. Dezember ist offen.",
     bild: "/images/salz-und-zucker-auslage.jpg",
     alt: "Hand mit Zange nimmt ein Schoko-Croissant aus der Auslage einer Bäckerei",
-    video: null,
-    url: null,
-    demo: false,
-  },
-  {
-    /* Seit 30.10.2026 an der Stelle, an der bis dahin der Novaluna-Rueckblick
-       stand (Emres Wunsch vom selben Tag). Der Beitrag dazu bleibt im Blog
-       unter /blog/800-doener-novaluna-eroeffnung — er ist nur nicht mehr
-       hier vorne.
-
-       KEIN FOTO, sondern eine gesetzte Grafik: Diese Karte zeigt keinen
-       Betrieb und kein Gericht, sondern den Code selbst. Ein Foto von einem
-       der vier Lokale waere hier irrefuehrend, weil die Aktion bei allen
-       vieren gilt. Erzeugt mit sharp aus einem SVG in den Markenfarben,
-       4:5 wie alle Karten dieser Reihe.
-
-       Die Namen stehen im Bild UND im Text — pruefe-blog.mts haelt sie mit
-       dem Uebersichtsbeitrag zusammen. Aendert sich die Liste, muss das Bild
-       neu erzeugt werden; sonst stimmt die Karte nicht mehr.
-
-       10.12.2026: Mr. Wen und KOI sind raus (Emres Ansage), die eigene
-       Mr.-Wen-Karte ebenso. Die Einzelbeitraege bleiben erreichbar und
-       sagen dort, dass die Aktion beendet ist. */
-    id: "aktion-code-salzburg-sucht",
-    kategorie: "Aktion",
-    titel: "Gratis dazu mit dem Code",
-    text: "Edamame gratis bei Soja, ein mittlerer Smoothie bei Kennys — den Code einfach beim Bestellen nennen.",
-    bild: "/images/code-salzburg-sucht.png",
-    alt: "Grafik in Hellblau mit dem Rabattcode SALZBURG SUCHT und den Namen Soja und Kennys",
-    code: "SALZBURG SUCHT",
     video: null,
     url: null,
     demo: false,

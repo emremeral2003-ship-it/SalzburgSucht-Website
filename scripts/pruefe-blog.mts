@@ -135,13 +135,12 @@ ok(!contentKarten.some((d) => d.id === "event-naya-matcha"),
    "die abgelaufene Naya-Karte ist von der Startseite genommen");
 ok(!contentKarten.some((d) => d.id === "event-novaluna-doener"),
    "die Novaluna-Karte ist von der Startseite genommen");
-/* Die Code-Karte nennt vier Betriebe — im Text und im Bild. Weicht sie vom
-   Uebersichtsbeitrag ab, ist eine der beiden Stellen veraltet. */
-const codeKarte = contentKarten.find((d) => d.id === "aktion-code-salzburg-sucht")!;
-ok(!!codeKarte && codeKarte.code === CODE, "Code-Karte traegt den Code");
-for (const name of ["Soja", "Kennys"])
-  ok(codeKarte.text.includes(name) && codeKarte.alt.includes(name), `Code-Karte nennt ${name} in Text und Bildbeschreibung`);
-ok(existsSync(`public${codeKarte.bild}`), `Bild der Code-Karte liegt vor (${codeKarte.bild})`);
+/* Seit 10.12.2026 steht keine Karte mehr zum Rabattcode auf der Startseite.
+   Taucht wieder eine auf, muessen ihre Namen zum Uebersichtsbeitrag passen —
+   bis dahin genuegt, dass keine mehr da ist. */
+ok(!contentKarten.some((d) => d.id === "aktion-code-salzburg-sucht"),
+   "die Code-Karte ist von der Startseite genommen");
+ok(!contentKarten.some((d) => d.code), "keine Karte wirbt mehr mit einem Rabattcode");
 /* Kein Fehler, aber ein Hinweis: Platzhalterbilder sollen nicht liegen
    bleiben. Sie sehen aus wie Design und sind in Wahrheit eine Luecke. */
 for (const k of contentKarten.filter((d) => d.bild.includes("/platzhalter/")))
